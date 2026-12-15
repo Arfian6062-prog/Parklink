@@ -43,7 +43,7 @@ function App() {
     <div className="shell">
       <header className="top">
         <button className="brand" onClick={() => go('akses')}>
-          <span className="mark" aria-hidden="true">P</span>
+          <img src="foto.jpg" alt="Foto Profil" class="mark">
           <span><b>ParkLink</b><small>Campus Smart Parking · Prototype</small></span>
         </button>
         <nav aria-label="Navigasi utama">
