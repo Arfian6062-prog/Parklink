@@ -43,7 +43,11 @@ function App() {
     <div className="shell">
       <header className="top">
         <button className="brand" onClick={() => go('akses')}>
-          <img src="WhatsApp Image 2026-12-14 at 14.44.40.jpeg" alt="Foto Profil" class="mark">
+            <img
+  src="WhatsApp Image 2026-12-14 at 14.44.40.jpeg"
+  alt="Foto Profil"
+  className="mark"
+/>
           <span><b>ParkLink</b><small>Campus Smart Parking · Prototype</small></span>
         </button>
         <nav aria-label="Navigasi utama">
