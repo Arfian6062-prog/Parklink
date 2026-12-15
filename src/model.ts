@@ -27,7 +27,7 @@ export const REASON: Record<Reason, { label: string; hint: string }> = {
 
 export const sampleDb = (): Db => ({
   students: [
-    { npm: '26014010039', name: 'Tarfian Yoga Pratama', program: 'Kewirausahaan' },
+    { npm: '26014010039', name: 'Muhammad Arfian Yoga Pratama', program: 'Kewirausahaan' },
     { npm: '00000000002', name: 'Mahasiswa Contoh Nonaktif', program: 'Manajemen' },
   ],
   cards: [
