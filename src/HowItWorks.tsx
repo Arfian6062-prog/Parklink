@@ -11,7 +11,7 @@ const GUIDE = [
 
 function youtubeId(url: string): string | null {
   const m = url.match(/^https:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})(?:[&?#].*)?$/);
-  return m && m[1] !== 'GANTI_ID_VI' ? m[1] : null;
+  return m && m[1] !== 'Nv2MgcJ9IQE' ? m[1] : null;
 }
 
 export function HowItWorks({ onTry }: { onTry: () => void }) {
@@ -45,7 +45,7 @@ export function HowItWorks({ onTry }: { onTry: () => void }) {
           {ready && <a className="btn primary" href={YOUTUBE_URL} target="_blank" rel="noreferrer">Tonton di YouTube</a>}
         </div>
         <div className="urlrow"><code>{YOUTUBE_URL}</code><button className="btn ghost" onClick={copy}>Salin URL</button></div>
-        <p className="muted" aria-live="polite">{copied || 'Ubah nilai YOUTUBE_URL di src/config.ts.'}</p>
+        
       </section>
 
       <button className="btn primary cta" onClick={onTry}>Coba simulasi akses</button>
